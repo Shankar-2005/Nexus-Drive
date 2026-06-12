@@ -1,6 +1,6 @@
 const mongoose = require("mongoose");
 
-mongoose.connect("mongodb+srv://Shanksr_db_user:Shankar2005@cluster0.81cipxt.mongodb.net/NexusDrive")
+mongoose.connect("mongodb+srv")
   .then(() => console.log("MongoDB connected"))
   .catch(err => console.log(err));
 
